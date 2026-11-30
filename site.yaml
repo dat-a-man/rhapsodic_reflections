@@ -16,6 +16,10 @@ author: "Uma Chandel"
 # Empty quotes mean no photograph.
 photo: "about/portrait.jpg"
 
+# The little service that keeps the hearts and comments under each essay.
+# Empty quotes switch hearts and comments off everywhere.
+responses: "https://rhapsodic-responses.rhapsodicreflections.workers.dev"
+
 # An optional line beneath the title on the cover. Empty quotes mean none.
 tagline: ""
 

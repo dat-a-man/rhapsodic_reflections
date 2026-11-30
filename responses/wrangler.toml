@@ -1,0 +1,22 @@
+# The small service behind the hearts and comments. See "Hearts and comments"
+# in the main README for how to deploy it and how to delete a comment.
+
+name = "rhapsodic-responses"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+# Only pages from these addresses can add hearts and comments.
+ALLOWED_ORIGINS = "https://www.rhapsodicreflections.com,https://rhapsodicreflections.com"
+SITE_URL = "https://www.rhapsodicreflections.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rhapsodic-responses"
+database_id = "c984bc13-be0b-44c0-9616-b44b377090e9"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["30 21 * * *"] # daily, 3 a.m. in India: clear old speed-limit records

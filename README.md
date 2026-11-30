@@ -147,6 +147,36 @@ change and old links to it would stop working.
 
 ---
 
+## Hearts and comments
+
+Under every essay, readers can tap a heart and leave a comment. They write
+their name first, then the comment, and it appears below the essay straight
+away. Their name is remembered on that phone or computer for next time.
+
+These are kept by a small service on Cloudflare (the `responses` folder),
+not on GitHub, because GitHub Pages can only serve finished pages.
+
+**To delete a comment,** open the private comments page (the link you were
+given when this was set up, ending in `/admin?key=…`). It lists every comment,
+newest first, with a **Delete** button. Keep that link to yourself: anyone who
+has it can delete comments. The key is also in `responses/.dev.vars` on the
+computer where it was set up; that file never goes to GitHub.
+
+**To switch hearts and comments off,** empty the quotes after `responses:` in
+[`site.yaml`](site.yaml). Nothing is deleted; put the address back to bring
+them back.
+
+Some protection is built in: a hidden box that catches automated spam, at most
+two links in a comment, and at most four comments in ten minutes from one
+connection. If the service is ever unreachable, the essays show exactly as
+before, without the heart and comments.
+
+**Changing the service** (only if you edit files in `responses`): from that
+folder, `npx wrangler deploy` sends the new version to Cloudflare. A push to
+GitHub does not.
+
+---
+
 ## If something looks wrong
 
 Wait two minutes and refresh; publishing takes about a minute.

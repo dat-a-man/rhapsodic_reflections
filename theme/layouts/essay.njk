@@ -49,6 +49,42 @@ layout: base.njk
   <p class="finis" aria-hidden="true">&#x2766;</p>
 </article>
 
+{#- Hearts and comments. Hidden until the comment service answers, so the essay never waits on it. -#}
+{%- if site.responses and not draft %}
+<section class="responses" data-responses data-api="{{ site.responses }}" data-page="{{ page.url }}" aria-labelledby="responses-heading" hidden>
+  <div class="heart">
+    <button type="button" class="heart__button" data-heart aria-pressed="false">
+      <svg class="heart__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.6-4.6-9.3-9.4C1.6 7.8 3.7 4.5 7.1 4.5c2.1 0 3.8 1.2 4.9 2.9 1.1-1.7 2.8-2.9 4.9-2.9 3.4 0 5.5 3.3 4.4 6.6-1.7 4.8-9.3 9.4-9.3 9.4z"/></svg>
+      <span class="sr-only">Loved this reflection</span>
+    </button>
+    <span class="heart__count" data-heart-count aria-live="polite"></span>
+  </div>
+
+  <h2 class="eyebrow eyebrow--ruled" id="responses-heading"><span>Comments</span></h2>
+  <ol class="comments" data-comments></ol>
+  <p class="comments__empty" data-comments-empty hidden>No comments yet. Be the first to write one.</p>
+
+  <form class="reply" data-reply novalidate>
+    <div class="reply__step" data-step="name">
+      <label class="reply__label" for="reply-name">Your name</label>
+      <input class="reply__field" id="reply-name" name="name" type="text" autocomplete="name" maxlength="60" enterkeyhint="next">
+      <button class="reply__button" type="submit">Continue</button>
+    </div>
+    <div class="reply__step" data-step="body" hidden>
+      <p class="reply__as">Writing as <strong data-as></strong> <button type="button" class="reply__change" data-change>Change name</button></p>
+      <label class="reply__label" for="reply-body">Your comment</label>
+      <textarea class="reply__field reply__field--body" id="reply-body" name="body" rows="5" maxlength="4000"></textarea>
+      <button class="reply__button" type="submit" data-post>Post comment</button>
+    </div>
+    <div class="reply__trap" aria-hidden="true">
+      <label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+    </div>
+    <p class="reply__status" data-status role="status" aria-live="polite"></p>
+  </form>
+</section>
+<script src="{{ '/assets/js/responses.js' | fresh }}" defer></script>
+{%- endif %}
+
 <nav class="onward" aria-label="More reflections">
   <div class="onward__pair">
     {%- if older %}

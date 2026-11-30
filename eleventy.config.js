@@ -36,6 +36,7 @@ function loadSite() {
     title: "Rhapsodic Reflections",
     author: "",
     photo: "",
+    responses: "",
     tagline: "",
     welcome: "",
     description: "",
@@ -83,6 +84,7 @@ export default async function (eleventyConfig) {
   eleventyConfig.ignores.add("**/_*");
   eleventyConfig.ignores.add("theme/assets/**");
   eleventyConfig.ignores.add("scripts/**");
+  eleventyConfig.ignores.add("responses/**");
 
   // Every essay gets a title, an address and a date, whatever was left out.
   eleventyConfig.addPreprocessor("essay-defaults", "md", function (data, content) {

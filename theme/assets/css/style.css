@@ -1203,6 +1203,216 @@ code {
   color: var(--paper);
 }
 
+/* ---- Hearts and comments ------------------------------------------------- */
+
+.responses {
+  max-width: var(--measure);
+  margin: 2.4rem auto 0;
+}
+.responses[hidden],
+.responses [hidden] {
+  display: none !important;
+}
+
+/* A single heart under the essay, like a pressed flower in the book. */
+.heart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 2.6rem;
+}
+.heart__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--mount);
+  color: var(--wine);
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(70, 40, 20, 0.08);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.heart__button:hover {
+  border-color: var(--gold);
+}
+.heart__button:active {
+  transform: scale(0.94);
+}
+.heart__button:disabled {
+  cursor: default;
+}
+.heart__icon {
+  width: 1.7rem;
+  height: 1.7rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+.heart__button[aria-pressed="true"] {
+  border-color: var(--wine);
+}
+.heart__button[aria-pressed="true"] .heart__icon {
+  fill: var(--wine);
+}
+/* An empty twin of the count on the left keeps the heart itself centred. */
+.heart::before,
+.heart__count {
+  flex: none;
+  min-width: 1.5em;
+}
+.heart::before {
+  content: "";
+}
+.heart__count {
+  color: var(--ink-soft);
+  font-size: 1.15em;
+  font-variant-numeric: lining-nums;
+}
+
+.comments {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.comment {
+  padding: 1.1rem 0 1.2rem;
+  border-bottom: 1px solid var(--rule);
+}
+.comment:first-child {
+  padding-top: 0;
+}
+.comment__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.8rem;
+  margin: 0 0 0.3rem;
+}
+.comment__name {
+  color: var(--oxblood);
+  font-family: var(--display);
+  font-size: 1.25em;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.comment__date {
+  color: var(--ink-soft);
+  font-size: 0.85em;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+}
+.comment__body {
+  margin: 0;
+  white-space: pre-line;
+}
+.comments__empty {
+  margin: 0;
+  color: var(--ink-soft);
+  font-style: italic;
+  text-align: center;
+}
+
+/* The form: one question at a time, in big, plain boxes. */
+.reply {
+  margin-top: 2rem;
+  padding: 1.3rem 1.3rem 1.1rem;
+  background: var(--paper-deep);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+}
+.reply__label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--wine);
+  font-weight: 600;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.12em;
+}
+.reply__field {
+  display: block;
+  width: 100%;
+  margin: 0 0 0.9rem;
+  padding: 0.5em 0.65em;
+  border: 1px solid #b9a582;
+  border-radius: 2px;
+  background: var(--mount);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1.45;
+}
+.reply__field:focus-visible {
+  outline-offset: 0;
+}
+.reply__field--body {
+  min-height: 7.5em;
+  resize: vertical;
+}
+.reply__button {
+  min-height: 2.75rem;
+  padding: 0.45em 1.5em 0.5em;
+  border: 1px solid var(--oxblood);
+  border-radius: 2px;
+  background: var(--oxblood);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 600;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+}
+.reply__button:hover {
+  background: var(--oxblood-deep);
+}
+.reply__button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.reply__as {
+  margin: 0 0 0.8rem;
+  color: var(--ink-soft);
+}
+.reply__as strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.reply__change {
+  margin-left: 0.4rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--wine);
+  font: inherit;
+  font-size: 0.9em;
+  text-decoration: underline;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+.reply__status {
+  min-height: 1.6em;
+  margin: 0.7rem 0 0;
+  color: var(--ink-soft);
+}
+.reply__status--problem {
+  color: var(--wine);
+  font-weight: 600;
+}
+/* For bots only: people never see or reach it. */
+.reply__trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* ---- Colophon ------------------------------------------------------------ */
 
 .colophon {
@@ -1354,6 +1564,7 @@ code {
   .skip,
   .strip,
   .onward,
+  .responses,
   .colophon__links,
   .colophon__top,
   .feature__more,

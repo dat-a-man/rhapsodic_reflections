@@ -7,3 +7,7 @@ _site/
 .DS_Store
 Thumbs.db
 *.log
+
+# The comment service: its local secret and working files.
+responses/.dev.vars
+responses/.wrangler/
