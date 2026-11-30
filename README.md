@@ -128,8 +128,12 @@ draft: true
 ## Changing things
 
 **The About page.** Open [`about/about.md`](about/about.md), press the pencil,
-and replace the words. To add her photograph, upload it to the `about` folder
-and follow the note at the top of that file; it appears in an arched frame.
+and replace the words.
+
+**Her photograph.** It is `about/portrait.jpg`, named by `photo:` in
+[`site.yaml`](site.yaml). It appears in an arched frame on the About page and
+in a small circle beside her name at the end of every essay. To change it,
+upload a new picture to the `about` folder and put its file name in `photo:`.
 
 **The site's name, her name, the welcome.** Open [`site.yaml`](site.yaml) and
 change the words between the quotes. Her name is signed at the end of every

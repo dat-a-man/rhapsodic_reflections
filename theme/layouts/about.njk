@@ -2,7 +2,7 @@
 layout: base.njk
 ---
 {#- The About page: an optional portrait in an arched frame, then her story. -#}
-{%- set portraitImage = portrait | findImage(page.inputPath) -%}
+{%- set portraitImage = (portrait or site.photo) | findImage(page.inputPath) -%}
 <article class="essay essay--about">
   <header class="essay__head">
     {%- if site.author %}

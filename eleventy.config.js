@@ -35,6 +35,7 @@ function loadSite() {
   const defaults = {
     title: "Rhapsodic Reflections",
     author: "",
+    photo: "",
     tagline: "",
     welcome: "",
     description: "",

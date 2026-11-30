@@ -1,8 +1,8 @@
 ---
 title: "Transported to a bygone time? Time travel? A walk down memory lane?"
 date: 14 November 2026
-cover: convent-of-jesus-and-mary-shimla.jpg
-cover_caption: "Convent of Jesus and Mary Shimla"
+cover: convent-of-jesus-and-mary-simla.jpg
+cover_caption: "Convent of Jesus and Mary Simla"
 ---
 
 # Transported to a bygone time? Time travel? A walk down memory lane?
@@ -19,7 +19,7 @@ Being perennials, the daisies grew year after year, promising students, onlooker
 
 Each one of us had a mission to fulfil, with occasional pauses when teacher filled in brief knowhows. The studious ones quickly took down points, while the lazy ones, me included, just waited to copy from them when required.
 
-“Alma, stop dreaming!” Teacher’s voice would recall me to the moment. She’ll never know I never did stop, till date.
+"Uma, stop dreaming!” Teacher’s voice would recall me to the moment. She’ll never know I never did stop, till date.
 
 Butterflies were caught without damaging wings. The gutsy girls impaled beetles and bugs on compasses, making others shudder. All specimens went into labelled bottles. The less adventurous girls just pressed leaves, flowers and grasses.
 

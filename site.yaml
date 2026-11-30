@@ -10,6 +10,12 @@ title: "Rhapsodic Reflections"
 # essay, heads the About page, and appears in the footer.
 author: "Uma Chandel"
 
+# Her photograph. It sits in a small circle beside her name at the end of
+# every essay, and in the arched frame on the About page. To change it, put
+# the new picture in the "about" folder and write its file name here.
+# Empty quotes mean no photograph.
+photo: "about/portrait.jpg"
+
 # An optional line beneath the title on the cover. Empty quotes mean none.
 tagline: ""
 

@@ -37,8 +37,13 @@ layout: base.njk
 
   {#- Signed by the site's author, unless the essay names its own (author: "…"), or author: "" for none. -#}
   {%- set signedBy = author if (author is defined) else site.author %}
+  {#- Her photograph sits beside her name, but not beside a guest author's. -#}
+  {%- set authorPhoto = (site.photo | findImage(page.inputPath)) if (signedBy == site.author) else null %}
   {%- if signedBy %}
-  <p class="signature"><span class="signature__by">by</span> {{ signedBy }}</p>
+  <p class="signature">
+    {%- if authorPhoto and authorPhoto.kind == "local" %}<span class="signature__photo"><img src="{{ authorPhoto.url }}" alt="" eleventy:widths="160,240" sizes="5rem"></span>{% endif -%}
+    <span class="signature__name">{{ signedBy }}</span>
+  </p>
   {%- endif %}
 
   <p class="finis" aria-hidden="true">&#x2766;</p>
