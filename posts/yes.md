@@ -21,7 +21,7 @@ Each one of us had a mission to fulfil, with occasional pauses when teacher fill
 
 "Uma, stop dreaming!” 
 
-Teacher’s voice would recall me to the moment. She’ll never know I never cloud...
+Teacher’s voice would recall me to the moment. She’ll never know I never could...
 
 Butterflies were caught without damaging their wings. The gutsy girls impaled beetles and bugs on compasses, making others shudder. All specimens went into labelled bottles. The less adventurous girls just pressed leaves, flowers and grasses.
 

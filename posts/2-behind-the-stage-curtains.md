@@ -1,11 +1,11 @@
 ---
-title: "Art makes us loose ourselves and find ourselves at the same time"
+title: "Art makes us lose ourselves and find ourselves at the same time"
 date: 30 November 2026
 cover: back-stage.png
 cover_caption: "Behind the stage curtains"
 ---
 
-# "Art makes us loose ourselves and find ourselves at the same time"
+# "Art makes us lose ourselves and find ourselves at the same time"
 
 Having walked down memory lane, my mind is flooded with those happy, carefree times. Of bright sunny days, of white clouds drifting across blue skies. Girls in meticulous uniforms, laughing, singing.
 
