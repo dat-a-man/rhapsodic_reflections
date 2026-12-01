@@ -41,7 +41,7 @@ layout: base.njk
   {%- set authorPhoto = (site.photo | findImage(page.inputPath)) if (signedBy == site.author) else null %}
   {%- if signedBy %}
   <p class="signature">
-    {%- if authorPhoto and authorPhoto.kind == "local" %}<span class="signature__photo"><img src="{{ authorPhoto.url }}" alt="" eleventy:widths="160,240" sizes="5rem"></span>{% endif -%}
+    {%- if authorPhoto and authorPhoto.kind == "local" %}<span class="signature__photo"><img src="{{ authorPhoto.url }}" alt="" eleventy:widths="160,320" sizes="5rem"></span>{% endif -%}
     <span class="signature__name">{{ signedBy }}</span>
   </p>
   {%- endif %}

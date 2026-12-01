@@ -5,13 +5,13 @@ cover: back-stage.png
 cover_caption: "Behind the stage curtains"
 ---
 
-# Art makes us loose ourselves and find ourselves at the same time
+# "Art makes us loose ourselves and find ourselves at the same time"
 
 Having walked down memory lane, my mind is flooded with those happy, carefree times. Of bright sunny days, of white clouds drifting across blue skies. Girls in meticulous uniforms, laughing, singing.
 
 We all looked forward to any activity that would break the study routine. School fête, exhibition, a celebration.
 
-Aware of my love for art, it was a foregone conclusion that I was honor bound to do most of the art work. All my study periods were shortened by a few minutes, the art and sports completely free. I was an unapproachable, highly valued specimen, residing temporarily in an impregnable fortress.
+Aware of my love for art, it was a foregone conclusion that I was honor bound to do most of the art work. Some of my study periods were shortened by a few minutes, the art and sports completely free. I was an unapproachable, highly valued specimen, residing temporarily in an impregnable fortress.
 
 The fortress was behind the stage curtains and unapproachable because of one of the nuns who accompanied me. Mother Magellan was our all time favourite and secretly called Mother Magnolia. She was very young, very fair and extremely beautiful. How we fought to hold her books, walk beside her or stand next to her for photographs!
 

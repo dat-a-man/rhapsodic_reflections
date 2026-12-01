@@ -97,7 +97,11 @@ export default async function (eleventyConfig) {
     if (!data.permalink) data.permalink = `/reflections/${slugify(data.page.fileSlug)}/`;
 
     // If the essay opens by repeating its own title as a heading, show it once.
-    if (heading && bare(heading.text) === bare(data.title)) return heading.rest || "\n";
+    // Quotation marks around that heading are kept: the author put them there.
+    if (heading && bare(heading.text) === bare(data.title)) {
+      if (/^["“'‘].*["”'’]$/.test(heading.text.trim())) data.title = heading.text.trim();
+      return heading.rest || "\n";
+    }
   });
 
   eleventyConfig.addDateParsing(function (value) {
