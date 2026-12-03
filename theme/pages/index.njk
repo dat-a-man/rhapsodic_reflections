@@ -15,12 +15,12 @@ eleventyImport:
 {%- endif %}
 
 {%- if not essays.length %}
-<p class="empty">The first reflection will appear here soon.</p>
+<p class="empty">My first reflection will appear here soon.</p>
 {%- else %}
 {%- set latest = essays[0] -%}
 {%- set latestPicture = latest | leadPicture %}
 <section class="latest" aria-labelledby="latest-heading">
-  <h2 class="eyebrow eyebrow--ruled" id="latest-heading"><span>The latest reflection</span></h2>
+  <h2 class="eyebrow eyebrow--ruled" id="latest-heading"><span>My latest reflection</span></h2>
   <article class="feature">
     {%- if latestPicture and latestPicture.kind == "local" %}
     <div class="feature__picture">

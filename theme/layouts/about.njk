@@ -6,7 +6,7 @@ layout: base.njk
 <article class="essay essay--about">
   <header class="essay__head">
     {%- if site.author %}
-    <p class="eyebrow">About the author</p>
+    <p class="eyebrow">About me</p>
     <h1 class="essay__title">{{ site.author }}</h1>
     {%- else %}
     <h1 class="essay__title">{{ (title or "About") | inlineMd | safe }}</h1>
@@ -33,5 +33,5 @@ layout: base.njk
 </article>
 
 <nav class="onward" aria-label="More">
-  <p class="onward__all"><a href="/">Read her reflections</a></p>
+  <p class="onward__all"><a href="/">Read my reflections</a></p>
 </nav>
