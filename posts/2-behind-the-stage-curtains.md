@@ -25,7 +25,7 @@ Time would fly as we squatted, our hands busy with the work before us. I learnt 
 
 It was the way we were handled, loved and cherished that made those days unforgettable. Those days within the Golden Gates. I should not have been surprised when some boarders were thrilled to see the end of that time period. For finally being with their families and loved ones.
 
-I only dare to mention it now that I envied those girls not being constantly checked, reprimanded or given the cold treatment for every misconduct!
+I only dare to mention it now that I envied those girls not being constantly checked, reprimanded or given the cold treatment for every misconduct! A treatment I was lavished with by my stern mother.
 
 Decades later, fresh are the imprints left by those dear friends. Of shared moments, happy and sad. The final goodbyes. Unconsciously, a tear trickles down my face.
 
