@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 ---
-{#- The About page: an optional portrait in an arched frame, then her story. -#}
+{#- The About page: an optional portrait in an oval frame, then her story. -#}
 {%- set portraitImage = (portrait or site.photo) | findImage(page.inputPath) -%}
 <article class="essay essay--about">
   <header class="essay__head">
@@ -15,7 +15,7 @@ layout: base.njk
 
   {%- if portraitImage and portraitImage.kind == "local" %}
   <figure class="portrait">
-    <div class="portrait__arch">
+    <div class="portrait__oval">
       <img src="{{ portraitImage.url }}" alt="{{ (portrait_alt | plain) if portrait_alt else ('A portrait of ' + site.author if site.author else 'A portrait of the author') }}" eleventy:widths="480,720,960" sizes="(min-width: 30em) 17rem, 62vw" loading="eager">
     </div>
     {%- if portrait_caption %}

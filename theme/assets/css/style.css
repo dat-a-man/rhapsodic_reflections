@@ -976,14 +976,14 @@ code {
   align-items: center;
   gap: 0.85rem;
 }
-/* Her photograph: the About page's arched, gilt-edged frame, in miniature. */
+/* Her photograph: the About page's oval, gilt-edged frame, in miniature. */
 .signature__photo {
   flex: none;
   display: block;
   width: 4.4rem;
   padding: 0.2rem;
   border: 1px solid var(--gold);
-  border-radius: 999px 999px 3px 3px;
+  border-radius: 50%;
   background: var(--mount);
   box-shadow: 0 1px 2px rgba(70, 40, 20, 0.08), 0 6px 14px rgba(70, 40, 20, 0.1);
 }
@@ -993,9 +993,10 @@ code {
 .signature__photo img {
   display: block;
   width: 100%;
-  height: 5.6rem;
+  height: auto;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  border-radius: 999px 999px 2px 2px;
+  border-radius: 50%;
   background: var(--paper-deep);
 }
 .signature + .finis {
@@ -1065,19 +1066,20 @@ code {
   max-width: 62%;
   margin: 0 auto 2.2rem;
 }
-/* An arched frame with a gilt edge. */
-.portrait__arch {
+/* An oval frame with a gilt edge. */
+.portrait__oval {
   padding: 0.4rem;
   border: 1px solid var(--gold);
-  border-radius: 999px 999px 4px 4px;
+  border-radius: 50%;
   background: var(--mount);
   box-shadow: 0 1px 2px rgba(70, 40, 20, 0.08), 0 12px 30px rgba(70, 40, 20, 0.12);
 }
-.portrait__arch img {
+.portrait__oval img {
   width: 100%;
-  height: 19em;
+  height: auto;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  border-radius: 999px 999px 2px 2px;
+  border-radius: 50%;
   background: var(--paper-deep);
 }
 .portrait figcaption {
@@ -1598,7 +1600,7 @@ code {
   }
   .photo,
   .feature__picture,
-  .portrait__arch {
+  .portrait__oval {
     box-shadow: none;
     break-inside: avoid;
   }

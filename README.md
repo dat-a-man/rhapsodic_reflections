@@ -131,8 +131,8 @@ draft: true
 and replace the words.
 
 **Her photograph.** It is `about/portrait.jpg`, named by `photo:` in
-[`site.yaml`](site.yaml). It appears in an arched frame on the About page and
-in a small circle beside her name at the end of every essay. To change it,
+[`site.yaml`](site.yaml). It appears in an oval frame on the About page and
+in a small oval beside her name at the end of every essay. To change it,
 upload a new picture to the `about` folder and put its file name in `photo:`.
 
 **The site's name, her name, the welcome.** Open [`site.yaml`](site.yaml) and
