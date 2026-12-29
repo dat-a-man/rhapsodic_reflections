@@ -1,9 +1,9 @@
 ---
-title: "Dreams do. Come true!"
+title: "Dreams do, Come true!"
 date: 29 December 2026
 ---
 
-#  Dreams do.
+#  Dreams do,
 #  Come true!
 
 The news of leaving Shimla to settle in Chandigarh was like a sword hanging overhead. It descended on a bright sunny day, and the days that followed were akin to a troubled dream. 
