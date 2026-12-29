@@ -96,6 +96,19 @@ export default async function (eleventyConfig) {
     data.title = written || heading?.text || titleFromSlug(data.page.fileSlug);
     if (!data.permalink) data.permalink = `/reflections/${slugify(data.page.fileSlug)}/`;
 
+    // A title set over several lines, each with its own "#", is one title:
+    // it is shown once, and keeps its line breaks.
+    const lines = [];
+    let rest = content;
+    for (let next = heading; next; next = leadingHeading(rest)) {
+      lines.push(next.text);
+      rest = next.rest;
+      if (lines.length > 1 && bare(lines.join("")) === bare(data.title)) {
+        data.title = lines.join("\n");
+        return rest || "\n";
+      }
+    }
+
     // If the essay opens by repeating its own title as a heading, show it once.
     // Quotation marks around that heading are kept: the author put them there.
     if (heading && bare(heading.text) === bare(data.title)) {
